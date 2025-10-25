@@ -1,0 +1,118 @@
+body {
+    background-color:rgb(247, 239, 229);
+}
+h1 {
+    color:#f6f3ee;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    width: 15cm;
+    margin-top:50px;
+    position: absolute;
+}
+h2 {
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+h3 {
+    color:#f6f3ee;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #3d2f2b;
+    font-weight: normal;
+}
+.autor {
+    position:absolute;
+    margin-top: 40cm;
+    margin-left: 1270px;
+    width:10cm;
+    padding:10px;
+    text-align: center;
+}
+.herramienta {
+    width: 5cm;
+    padding:15px;
+    text-align:center;
+    border: 2px solid #ffffff;
+    margin-left: 1380px;
+    margin-top: 1.5cm;
+    position:absolute;
+}
+p {
+    color:#3d2f2b;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 2;
+}
+.parrafo1 {
+    text-align:justify;
+    margin-left: 2.15cm;
+    width: 18cm;
+    position:absolute;
+    margin-top:7cm;
+}
+.parrafo2 {
+    text-align: justify;
+    width: 18cm;
+    margin-left:2.15cm;
+    position:absolute;
+    margin-top:15cm;
+}
+.parrafo3 {
+    text-align: justify;
+    width: 18cm;
+    margin-left: 24.5cm;
+    position:absolute;
+    margin-top: 23cm;
+}
+.parrafo4 {
+    text-align: justify;
+    position: absolute;
+    width:18cm;
+    margin-left:24.5cm;
+    margin-top:31cm;
+}
+.figuraFondo {
+    background-color: #3d2f2b;
+    height: 4cm;
+    margin-left:-10px;
+    margin-top:-0.75cm;
+    position:relative;
+    z-index:-1;
+}
+.imagen {
+    margin-left: 23cm;
+    width:20cm;
+    height:15cm;
+    position:absolute;
+    z-index:0;
+    margin-top: 200px;
+}
+.positionTitulo1 {
+    position:absolute;
+    margin-left: 4.5cm;
+    margin-top:5.5cm;
+    text-align: center;
+}
+.positionTitulo2 {
+    position:absolute;
+    margin-top:13.5cm;
+    margin-left: 7cm;
+    position:absolute;
+    
+}
+.positionTitulo3 {
+    position:absolute;
+    margin-left: 30cm;
+    margin-top:22cm;
+}
+.positionTitulo4 {
+    position: absolute;
+    margin-top:30cm;
+    margin-left:29.5cm;
+}
+.segundaImagen {
+    margin-left: 1.5cm;
+    width:20cm;
+    height:15cm;
+    position:absolute;
+    z-index:0;
+    margin-top: 25cm;
+}
